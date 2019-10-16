@@ -1,3 +1,21 @@
+# Goal
+
+To export `erector` as a template tag with properties that provide access to all helper methods, as well as export each helper method individually.
+
+```
+import * as module from './lib/erector';
+
+// module.erector is a template tag
+// module[helper_name] is a helper method (if, cmp, and, or, etc.)
+// module.erector[helper_name] is a helper method
+```
+
+Also keep types functional and minimize boilerplate.
+
+# Decision
+
+Use `function` and `namespace` merging.
+
 # Approaches
 
 ## Interface
