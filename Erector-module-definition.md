@@ -23,6 +23,7 @@ Use `function` and `namespace` merging.
 * create `IErector` interface as function and properties
 	* e.g. `{ (strings, exps): Statement; raw: Raw... }`
   * **deal breaker:** `IErector` interface must repeat function signatures from `Erector` class
+  * this could also be done without an interface, which would make `erector` an instance of a union type, which would be nice to avoid
 * assign `erector: IErector` using `Object.assign(fn, properties)`
 	* set properties to `Erector.*`
 * export assignment of `erector.*` to const `*` in the main module
