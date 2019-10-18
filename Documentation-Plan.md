@@ -24,13 +24,13 @@
 
 # Plan
 
-- ⛪️🐣Introduce objectives
-- ⛪️🐣High level API view
-- ⛪️🐣🏃‍♂️Knex conversion examples ranging from simple replacement-only queries to complex conditional queries
-- 🏃‍♂️🎭📝Document each entity with TypeDoc
-- 🎭📝Document architecture
-  - Class diagram
-- 📝Document contributor process
-- 📝Document npm commands
-- 📝Document build and release process
-- 📝Document style guide
+- [ ] ⛪️🐣Introduce objectives
+- [ ] ⛪️🐣High level API view
+- [ ] ⛪️🐣🏃‍♂️Knex conversion examples ranging from simple replacement-only queries to complex conditional queries
+- [ ] 🏃‍♂️🎭📝Document each entity with TypeDoc
+- [ ] 🎭📝Document architecture
+  - [ ] Class diagram
+- [ ] 📝Document contributor process
+- [ ] 📝Document npm commands
+- [ ] 📝Document build and release process
+- [ ] 📝Document style guide
