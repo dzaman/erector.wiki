@@ -24,4 +24,4 @@ Contributor-related tasks can be deferred, because there are only 2 contributors
 
 ### 1.1+
 
-- Knex Generator
+- [ ] Knex Generator
