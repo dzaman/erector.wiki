@@ -1,5 +1,7 @@
 # Goal
 
+### Pre beta
+
 - Evangelize
   - Explain overall philosophy/motivations
   - Illustrate common and complex use-cases
@@ -10,6 +12,9 @@
   - Explain all interfaces
 - Help users customize it
   - Support extending, monkey-patching, etc.
+
+### Pre 1.0
+
 - Onboard new contributors quickly
   - Quickstart guide
   - Explain concepts and goals
