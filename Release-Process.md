@@ -40,3 +40,11 @@ Documentation should be built and pushed to the major-version documentation dire
 - https://docs.npmjs.com/cli/dist-tag
 - https://medium.com/@mbostock/prereleases-and-npm-e778fc5e2420
 - https://blog.npmjs.org/post/165769683050/publishing-what-you-mean-to-publish
+
+# Decision
+
+None yet
+
+# Approaches
+
+None yet
