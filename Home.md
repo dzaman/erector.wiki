@@ -5,7 +5,7 @@
   * [`erector` Module Definition](erector-module-definition)
 * Process and Tooling
   * [Release Process](release-process)
-  * [Add Dependency: `lodash`](add-dependency-lodash)
+  * [Add `lodash` Dependency](add-lodash-dependency)
 
 ## Design Docs
 * [`knex` Migrator](knex-migrator)
