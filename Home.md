@@ -8,5 +8,5 @@
   * [Utility Functions](utility-functions)
 
 ## Design Docs
-* [`knex` Migrator](knex-migrator)
 * [Documentation Plan](documentation-plan)
+* [`knex` Migrator](knex-migrator)
