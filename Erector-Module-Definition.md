@@ -16,7 +16,7 @@ Also keep types functional and minimize boilerplate.
 
 Use `function` and `namespace` merging.
 
-# Approaches
+# Options
 
 ## Interface
 * define `Erector` class
