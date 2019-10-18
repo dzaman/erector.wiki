@@ -2,20 +2,20 @@
 
 ### Pre beta
 
-- Evangelize
+- **⛪️ Evangelize**
   - Explain overall philosophy/motivations
   - Illustrate common and complex use-cases
-- Onboard users quickly
+- **🐣 Onboard users quickly**
   - Make common functionality easy to grasp
-- Help user get the most out of it
+- **🏃‍♂️ Help user get the most out of it**
   - Explain all functionality in detail
   - Explain all interfaces
-- Help users customize it
+- **🎭 Help users customize it**
   - Support extending, monkey-patching, etc.
 
 ### Pre 1.0
 
-- Onboard new contributors quickly
+- **📝 Onboard new contributors quickly**
   - Quickstart guide
   - Explain concepts and goals
   - Explain architecture
@@ -24,4 +24,13 @@
 
 # Plan
 
-TBD
+- ⛪️🐣Introduce objectives
+- ⛪️🐣High level API view
+- ⛪️🐣🏃‍♂️Knex conversion examples ranging from simple replacement-only queries to complex conditional queries
+- 🏃‍♂️🎭📝Document each entity with TypeDoc
+- 🎭📝Document architecture
+  - Class diagram
+- 📝Document contributor process
+- 📝Document npm commands
+- 📝Document build and release process
+- 📝Document style guide
