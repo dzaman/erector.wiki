@@ -30,7 +30,7 @@
   - [ ] Module methods
   - [ ] Escaping
 - [ ] ⛪️🐣🏃‍♂️Knex conversion examples ranging from simple replacement-only queries to complex conditional queries
-  - [ ] <list queries>
+  - [ ] \<list queries\>
 - [ ] 🏃‍♂️🎭📝Document each entity with TypeDoc
   - Include version feature was added
 - [ ] 🎭📝Document architecture
