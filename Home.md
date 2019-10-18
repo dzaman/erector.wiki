@@ -1,11 +1,12 @@
 # Table of Contents
 
 ## Decision Documentation
-* Architecture
+* Architecture / API / Implementation
+  * [Postfix Operators](postfix-operators)
+  * [Utility Functions](utility-functions)
   * [`erector` Module Definition](erector-module-definition)
 * Process and Tooling
   * [Release Process](release-process)
-  * [Utility Functions](utility-functions)
 
 ## Design Docs
 * [Milestone Plan](milestone-plan)
