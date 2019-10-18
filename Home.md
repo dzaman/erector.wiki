@@ -4,8 +4,8 @@
 * Architecture
   * [`erector` Module Definition](erector-module-definition)
 * Process and Tooling
-  * [Utility Functions](utility-functions)
   * [Release Process](release-process)
+  * [Utility Functions](utility-functions)
 
 ## Design Docs
 * [Documentation Plan](documentation-plan)
