@@ -32,7 +32,7 @@ It's possible that custom code will be more likely to have bugs, but that may be
 
 |Function|Coverage|Notes|
 |-|-|-|
-|`clone`|🤷‍♀️||
+|`clone`|🤷‍♀️|Used to clone parameter inputs to `template` so that modifications to `List` other `QueryParts` do not impact the inputs. Cloning of other types supported by [the Lodash algorithm](https://github.com/lodash/lodash/blob/4.17.15/lodash.js#L2620) is not necessary as those types can be shallow-copied.|
 |`each`|✅|Used to iterate over `Arrays` only.|
 |`isArray`|✅|Used to distinguish between `Arrays`, `Objects`, `undefined`, and single values in parameter types.|
 |`isEmpty`|✅|Used to determine subquery comparison can be dropped because the input array is empty. Could check `length`. Could consider supporting `Set` and `Map`, but being strict is probably better.
