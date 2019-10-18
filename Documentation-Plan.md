@@ -26,11 +26,17 @@
 
 - [ ] ⛪️🐣Introduce objectives
 - [ ] ⛪️🐣High level API view
+  - [ ] Import approaches
+  - [ ] Module methods
+  - [ ] Escaping
 - [ ] ⛪️🐣🏃‍♂️Knex conversion examples ranging from simple replacement-only queries to complex conditional queries
+  - [ ] <list queries>
 - [ ] 🏃‍♂️🎭📝Document each entity with TypeDoc
+  - Include version feature was added
 - [ ] 🎭📝Document architecture
   - [ ] Class diagram
 - [ ] 📝Document contributor process
+  - [Open issue,] fork, run tests + coverage + lint, build, open PR
 - [ ] 📝Document npm commands
 - [ ] 📝Document build and release process
 - [ ] 📝Document style guide
