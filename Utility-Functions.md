@@ -10,7 +10,11 @@ None yet
 
 # Options
 
-## Lodash
+## Lodash Dependency
+
+tbd
+
+## Lodash Vendor File
 
 tbd
 
