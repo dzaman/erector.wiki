@@ -6,7 +6,7 @@
 
 # Decision
 
-Implementing `isEqual`, `isPlainObject`, `isTypedArray`, and a simplified `clone` is not prohibitively difficult or risky, and avoids introducing a dependency.
+Implementing `isEqual`, `isPlainObject`, `isTypedArray`, and a simplified `clone` is not prohibitively difficult or risky, and avoids introducing a dependency. All other current Lodash function usage has native equivalents.
 
 # Options
 
