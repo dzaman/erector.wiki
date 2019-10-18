@@ -45,6 +45,6 @@ Documentation should be built and pushed to the major-version documentation dire
 
 None yet
 
-# Approaches
+# Options
 
 None yet
