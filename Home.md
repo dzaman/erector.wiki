@@ -4,4 +4,4 @@
   * Architecture
     * [`erector` module definition](erector-module-definition)
   * Process and Tooling
-    * [release process](Release-Process)
+    * [release process](release-process)
