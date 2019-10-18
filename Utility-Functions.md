@@ -40,7 +40,7 @@ It's possible that custom code will be more likely to have bugs, but that may be
 |`isObject`|✅|Used to determine distinguish between `Array` and `Object` in parameter types.|
 |`isPlainObject`|📝|Used to distinguish between class instances and plain objects when interpreting if a value contains undefined bindings and when determining the bindings are named or positional. Would required non-trivial code.|
 |`isString`|✅|Used to determine if first arg to `List` constructor is a string.|
-|`isTypedArray`|✅|Can use isTypedArray from `util` (which is what Lodash does) but [need to be careful](https://github.com/lodash/lodash/blob/4.17.15/lodash.js#L436) about older versions of node.|
+|`isTypedArray`|📝|Can use isTypedArray from `util` (which is what Lodash does) but [need to be careful](https://github.com/lodash/lodash/blob/4.17.15/lodash.js#L436) about older versions of node.|
 |`isUndefined`|✅|Used to determine if a value in a data structure is undefined, because undefined bindings should be ignored.|
 |`keys`|✅|Used to grab keys from an `Object`. `Array` support is not leveraged, so `Object.keys` will work.|
 |`reduce`|✅|Is currently used to reduce an object, but `Object.keys` will do the trick.|
