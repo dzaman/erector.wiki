@@ -2,7 +2,7 @@
 
 ### Support Semantic Versioning including alpha, beta, and rc
 
-`erector` will be released initially as 0.1.0 and will follow semver right-shifted (0.major.minor) until the API is stabilized as 1.0.0. Alpha, beta, and rc branches will be used when developing new major versions.
+~`erector` will be released initially as 0.1.0 and will follow semver right-shifted (0.major.minor) until the API is stabilized as 1.0.0.~ Alpha, beta, and rc branches will be used when developing ~new~ major versions. (While the tooling can support arbitrary versioning, deviating will require a work-around and may have unknown adverse effects.)
 
 An alternative would be to initially release as 1.0.0-alpha and increment through beta and rc.
 
