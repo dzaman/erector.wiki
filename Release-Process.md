@@ -43,8 +43,10 @@ Documentation should be built and pushed to the major-version documentation dire
 
 # Decision
 
-None yet
+`semantic-release` because it is the most popular solution by a wide margin, it satisfies all stated goals, and its opinionated philosophy of making versioning unromantic and unsentimental is compelling.
 
-# Options
+### Prior to 1.0.0
 
-None yet
+The package will progress through `pre-alpha`, `alpha`, and `beta`
+
+
